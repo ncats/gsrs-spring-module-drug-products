@@ -35,6 +35,13 @@ public class ProductApplication extends ProductCommonData {
     @Column(name="APPLICATION_NUMBER")
     public String applicationNumber;
 
+    @Indexable
+    @Column(name="RELATIONSHIP")
+    public String relationship;
+
+    @Column(name="URL")
+    public String url;
+
     // Set Parent Class
     @Indexable(indexed=false)
     @ParentReference
